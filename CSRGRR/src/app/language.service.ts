@@ -228,6 +228,12 @@ const PROJECT_DESCRIPTIONS: Record<
         es: 'Proyecto arqueológico digital dedicado a documentar y cartografiar los monumentos y tumbas de la necrópolis tebana de Egipto.',
         gl: 'Proxecto arqueolóxico dixital dedicado a documentar e cartografar os monumentos e tumbas da necrópole tebana de Exipto.',
         pt: 'Projeto arqueológico digital dedicado a documentar e mapear os monumentos e túmulos da necrópole tebana do Egito.'
+    },
+
+    'boe-egyptologie': {
+        es: 'Revista científica, independiente y de acceso abierto, con preservación a largo plazo de sus publicaciones, dedicada al estudio del antiguo Egipto en todas sus formas.',
+        gl: 'Revista científica, independente e de acceso aberto, con preservación a longo prazo das súas publicacións, dedicada ao estudo do antigo Exipto en todas as súas formas.',
+        pt: 'Revista científica, independente e de acesso aberto, com preservação a longo prazo das suas publicações, dedicada ao estudo do antigo Egito em todas as suas formas.'
     }
 };
 

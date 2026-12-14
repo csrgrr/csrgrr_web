@@ -160,5 +160,18 @@ export const PROJECTS: Project[] = [
     image: 'assets/projects/TMP.svg',
     technologies: [],
     year: 1978
+  },
+  {
+    id: 'boe-egyptologie',
+    category: ProjectCategory.ThirdParty,
+    labels: [ProjectLabel.Network],
+    name: "Bibliothèque ouverte d'égyptologie (BOE)",
+    description: 'Scientific, open-access, independent journal, with long-term preservation of its publications, dedicated to the study of ancient Egypt in all its forms.',
+    creator: 'Bibliothèque Ouverte des Mondes Anciens (BOMA)',
+    creatorLink: 'https://boegyptologie.github.io/fr/about.html',
+    webUrl: 'https://boegyptologie.github.io/fr/about.html',
+    image: 'assets/projects/boe.png',
+    technologies: [],
+    year: 2025
   }
 ];
